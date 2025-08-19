@@ -22,7 +22,7 @@ SMBee is a lightweight Python tool for detecting and analyzing SMB services on n
 Simply download the SMBee.py script:
 
 ```bash
-git clone https://github.com/username/SMBee.git
+git clone https://github.com/hero2zero/SMBee.git
 cd SMBee
 ```
 
